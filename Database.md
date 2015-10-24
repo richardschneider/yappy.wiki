@@ -12,3 +12,6 @@ Install [mongo](https://www.mongodb.org/downloads?_ga=1.34695457.1689087146.1445
     rs-ds051838:PRIMARY> db.runCommand({ping:1});
     { "ok" : 1 }
 
+## Local database
+
+Follow [these instructions](https://docs.mongodb.org/getting-started/shell/tutorial/install-mongodb-on-windows/) to setup mongo database server.
