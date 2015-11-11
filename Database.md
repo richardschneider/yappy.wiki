@@ -15,3 +15,7 @@ Install [mongo](https://www.mongodb.org/downloads?_ga=1.34695457.1689087146.1445
 ## Local database
 
 Follow [these instructions](https://docs.mongodb.org/getting-started/shell/tutorial/install-mongodb-on-windows/) to setup mongo database server.
+
+## Server configuration
+
+The API server uses a [configuration file](https://github.com/richardschneider/ecom/tree/master/config) that specifies which database(s) to use.  The [config](https://www.npmjs.com/package/config) package is used  so that different environments (development, CI, production, ...) can use different one.
