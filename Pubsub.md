@@ -1,4 +1,4 @@
-[Publish/Subscribe]((https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern)) (pubsub) is used for inter-communication in loosely-coupled system.
+[Publish/Subscribe](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern), aka `pubsub`, is used for inter-communication in a loosely-coupled system.
 
 ## Implementation
 The `app.peers` object contains the `publish`, `subscribe` and `unsubscribe` functions. The [strong-pubsub](https://github.com/strongloop/strong-pubsub) package used.  We can start out with just a local in-app pubsub for the time being.  Then later scale-out to the internet to inform other server and even clients.
