@@ -1,14 +1,32 @@
-0. Secure audit logging (sally)
-1. Standard express request/response middlware (compression, bodyParser, ...)
-2. Multi-tenancy - determines the tenant based on the URL
-3. Resource/document munging
+0. `sally` Secure audit logging
+1. `express` Standard express request/response middleware (compression, bodyParser, ...)
+2. `multi-tenancy` Determines the tenant based on the URL and prevents returning other tenant's data
+3. `mung` Resource/document transformation
    * Redact - removing sensitive data
-   * Metadata - adding `_metadata` and preventing access to other tenant's data
+   * Metadata - adding `_metadata` and 
    * Upgrade - gradual upgrade of a resource
-4. Mini applications (plug-ins)
+4. `plug-ins` Mini applications
    * `/api/media`
    * `/api/:type`
    * `/forex`
    * `/api-test`
 
-When a lower ring needs access to a equal or higher ring it must call the server via `myself` - [dog food #70](https://github.com/richardschneider/ecom/issues/70) 
+When a lower ring needs access to higher ring it must call the server via `myself` - [dog food #70](https://github.com/richardschneider/ecom/issues/70) 
+
+````
+myself(req)
+   .get('/api/tenant/123')
+   .then(tentant => ...);
+````
+
+Components at the same ring level can off-load work to each other using the `handle` method.  Here `media` lets `crud` do some of the work.
+
+````
+router.get('/media', function(req, res, next) {
+    return crud.handle(req, res, next);
+});
+
+router.get('/media/:id', function(req, res, next) {
+    return crud.handle(req, res, next);
+});
+````
