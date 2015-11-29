@@ -1,6 +1,11 @@
 0. `sally` Secure audit logging
-1. `express` Standard express request/response middleware (compression, bodyParser, ...)
-2. `multi-tenancy` Determines the tenant based on the URL and prevents returning other tenant's data
+1. `express` 
+    * Standard express request/response middleware (compression, bodyParser, ...)
+    * self-test - verifies that a response is correct
+2. `authentication` *TODO*
+2. `authorization`
+   * multi-tenancy - Determines the tenant based on the URL and prevents returning other tenant's data
+   * permissions - activity based permissions *TODO*
 3. `mung` Resource/document transformation
    * Redact - removing sensitive data
    * Metadata - adding `_metadata` and 
