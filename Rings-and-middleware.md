@@ -2,10 +2,10 @@
 1. `express` 
     * Standard express request/response middleware (compression, bodyParser, ...)
     * self-test - verifies that a response is correct
-2. `authentication` *TODO*
-2. `authorization`
+2. `security`
    * multi-tenancy - Determines the tenant based on the URL and prevents returning other tenant's data
-   * permissions - activity based permissions *TODO*
+   * authentication - identity the user
+   * authorization - activity based permissions
 3. `mung` Resource/document transformation
    * Redact - removing sensitive data
    * Metadata - adding `_metadata` and 
