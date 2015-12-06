@@ -3,5 +3,5 @@ These are the roles that are used in our [user stories](https://github.com/richa
 - `buyer` someone who wants to buy a product
 - `devops` someone who develops and manages the ecom operations
 - `seller` someone who sells a product
-- `tenant` someone who owns and manages part of the ecom cloud
+- `tenant` or `owner` someone who owns and manages part of the cloud service
 - `user` someone who uses the ecom system
