@@ -22,7 +22,7 @@ The supported activities are
 - `view` get the plain text version
 - `change` create and/or update classified information
 
-## Service permission
+## Service
 
 A service is an adapter to another system.  Services are grouped by functionality, so that the system can still be used even if one service provider is failing.  The current service groups
 - `fxrates` foreign currency exchange rates
@@ -30,4 +30,4 @@ A service is an adapter to another system.  Services are grouped by functionalit
 
 The permission to use a service is composed of the service group and service name; such as `service:fxrates:use:yahooXchange`.
  
-**TODO**
+This is only one activity `use`.
