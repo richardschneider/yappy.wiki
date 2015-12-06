@@ -31,3 +31,7 @@ A service is an adapter to another system.  Services are grouped by functionalit
 The permission to use a service is composed of the service group and service name; such as `service:fxrates:use:yahooXchange`.
  
 This is only one activity `use`.
+
+## Misc
+
+- `public:view` permission that everyone has
