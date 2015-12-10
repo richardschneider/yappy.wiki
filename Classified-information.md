@@ -14,4 +14,40 @@ By default he server never releases classified information in the plain.  The in
 
 When data is redacted, the server adds an URL into the `_metadata` for retrieval of the plain text.
 
+````http
+GET /api/bear/5669f60eba535d4e1bf6b307
 
+HTTP/1.1 200 OK
+
+{
+  "likes": [
+    "honey"
+  ],
+  "modifiedOn": "2015-12-10T22:00:46.222Z",
+  "name": [
+    {
+      "tag": "en",
+      "text": "teddy bear with a secret"
+    }
+  ],
+  "!secret": "███████",
+  "_metadata": {
+    "self": "/api/bear/5669f60eba535d4e1bf6b307",
+    "type": "bear",
+    "redactions": {
+      "/!secret": "/api/bear/5669f60eba535d4e1bf6b307?only=/!secret"
+    }
+  }
+}
+```
+
+In the above example, the `_metada.redactions` contains the URL(s) for any redacted field.  In this case there is only on redacted name `!secret`.  Note the `redactions` key is a JSON Pointer to the redacted field.  Following the link returns the plain text of the secret.
+
+````http
+GET /api/bear/5669f60eba535d4e1bf6b307?only=/!secret
+
+HTTP/1.1 200 OK
+Content-Type: text/plain; charset=utf-8
+
+hates honey
+````
