@@ -41,7 +41,7 @@ HTTP/1.1 200 OK
 }
 ```
 
-In the above example, the `_metada.redactions` contains the URL(s) for any redacted field.  In this case there is only on redacted name `!secret`.  Note the `redactions` key is a JSON Pointer to the redacted field.  Following the link returns the plain text of the secret.
+In the above example, the `_metada.redactions` contains the URL(s) for any redacted field.  In this case there is only one redacted name, `!secret`.  Note that the `redactions` key is a JSON Pointer to the redacted field.  Following the link returns the plain text of the secret.
 
 ````http
 GET /api/bear/5669f60eba535d4e1bf6b307?only=/!secret
