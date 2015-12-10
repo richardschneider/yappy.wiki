@@ -17,9 +17,9 @@ prefix | level
 
 ## Data at rest
 
-`classified` information is encrypted at the application layer.  This prevents exposing the information in backups or by admins use database inspection tools.  The [AES-256-GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode) algorithm is used; it is an authenticated encryption algorithm designed to provide both data authenticity (integrity) and confidentiality.
+`classified` information is encrypted at the application layer.  This prevents exposing the information in backups or by sysadmins using database inspection tools.  The [AES-256-GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode) algorithm is used; it is an authenticated encryption algorithm designed to provide both data authenticity (integrity) and confidentiality.
 
-Encrypted data contains a *key id* and *algorithm id*, which allows for key rotation/retirement and algorithm upgrade. 
+Encrypted data contains a *key id* and *algorithm id*, which allows for key rotation/retirement and algorithm upgrades. 
 
 ## Data in transit
 
