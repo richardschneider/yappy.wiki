@@ -6,6 +6,15 @@ Classified information is data that is claimed to be sensitive information that 
 - `secret` redacted and stored as  cipher text  and is not searchable
 - `top-secret` same as `secret` but also requires approval from someone who can already view the information
 
+By convention, `classified` (anything above `unclassified`) information has a property name starting with one of the following special symbols
+
+prefix | level
+------- | -----
+`*` | `restricted`
+`~` | `sensitive`
+`!` | `secret`
+`^` | `top-secret`
+
 ## Data at rest
 
 ## Data in transit
