@@ -19,6 +19,8 @@ prefix | level
 
 `classified` information is encrypted at the application layer.  This prevents exposing the information in backups or by admins use database inspection tools.  The [AES-256-GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode) algorithm is used; it is an authenticated encryption algorithm designed to provide both data authenticity (integrity) and confidentiality.
 
+Encrypted data contains a *key id* and *algorithm id*, which allows for key rotation/retirement and algorithm upgrade. 
+
 ## Data in transit
 
 By default he server never releases classified information in the plain.  The information is always redacted as `███████`.  A special call to the service is made to get the plain text version and of course a permission is required, which contains the security level, resource type, the activity name, resource id and classified information field name, such as `restricted:customer:view:123:dob`.
