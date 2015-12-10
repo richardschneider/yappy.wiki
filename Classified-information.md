@@ -23,7 +23,7 @@ Encrypted data contains a *key id* and *algorithm id*, which allows for key rota
 
 ## Data in transit
 
-By default he server never releases classified information in the plain.  The information is always redacted as `███████`.  A special call to the service is made to get the plain text version and of course a permission is required, which contains the security level, resource type, the activity name, resource id and classified information field name, such as `restricted:customer:view:123:dob`.
+By default, the server never releases classified information in the plain.  The information is always redacted as `███████`.  A special call to the service is made to get the plain text version and of course a permission is required, which contains the security level, resource type, the activity name, resource id and classified information field name, such as `restricted:customer:view:123:dob`.
 
 When data is redacted, the server adds an URL into the `_metadata` for retrieval of the plain text.
 
