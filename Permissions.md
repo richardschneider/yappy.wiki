@@ -20,7 +20,7 @@ By default the server never releases classified information in the plain.  The i
 
 The supported activities are 
 - `view` get the plain text version
-- `change` create and/or update classified information
+- `change` update (PUT or PATCH) classified information
 
 ## Service
 
