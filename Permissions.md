@@ -18,9 +18,7 @@ Classified information is data that is claimed to be sensitive information that 
 
 By default the server never releases classified information in the plain.  The information is always redacted as `███████`.  A special call to the service is made to get the plain text version and of course a permission is required, which contains the security level, resource type, the activity name, resource id and classified information field name, such as `restricted:customer:view:123:dob`.
 
-The supported activities are 
-- `view` get the plain text version
-- `change` update (PUT or PATCH) classified information
+The supported activity is `view`.
 
 ## Service
 
