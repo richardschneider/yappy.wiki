@@ -5,8 +5,8 @@ Available services and their configuration is `tenant` specific.
 The following service types (use) are currently defined
 
 - `forex` get the foreign exchange rates
-- `translate` get a language translation for a phrase 
-- `authenticate` authenticate a user
+- `translation` get a language translation for a phrase 
+- `authentication` authenticate a user
 
 
  
