@@ -13,3 +13,10 @@ Caches need to be [invalidated](https://github.com/richardschneider/ecom/issues/
 A Workflow can listen for an event and then kick-off some processing task.
 
 For example, when a `tenant` is created it **should** receive an email to activate the account.  Or when a purchase is authorised then the `fulfillment` system is engaged.
+
+## Events
+
+**TODO**
+
+`topic` | `message`
+------- | --------
