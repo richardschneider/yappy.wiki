@@ -15,11 +15,22 @@ Get the foreign exchanges rates for a specified currency.
 
 ````javascript
 function (base, currencies, options)
+````
 
 `base` - the base currency, an ISO-xxxx
 `currencies` - the `Array` of currencies whose exchanged rates are needed
 
-````
 Sample output
-````
+````json
+{
+  "source": "http://fixer.io",
+  "base": "NZD",
+  "date": "2015-12-16T02:00:00Z",
+  "rates": {
+    "USD": 0.67504,
+    "CNY": 4.3669,
+    "EUR": 0.61744,
+    "NZD": 1
+  }
+}
 ```` 
