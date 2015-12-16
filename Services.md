@@ -17,8 +17,8 @@ Get the foreign exchanges rates for a specified currency.
 function (base, currencies, options)
 ````
 
-`base` - the base currency, an ISO-xxxx
-`currencies` - the `Array` of currencies whose exchanged rates are needed
+- `base` - the base currency, an ISO-xxxx
+- `currencies` - the `Array` of currencies whose exchanged rates are needed
 
 Sample output
 ````json
