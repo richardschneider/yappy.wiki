@@ -8,8 +8,7 @@ The following service types (use) are currently defined
 - `translation` get a language translation for a phrase 
 - `authentication` authenticate a user
 
-Fxrates
------
+## fxrates
 
 Get the foreign exchanges rates for a specified currency.
 
