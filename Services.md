@@ -16,7 +16,7 @@ Get the foreign exchanges rates for a specified currency.
 function (base, currencies, options)
 ````
 
-- `base` - the base currency, an ISO-xxxx
+- `base` - the base currency, an alphabetic [ISO 4217 Currency code](http://www.iso.org/iso/home/standards/currency_codes.htm)
 - `currencies` - the `Array` of currencies whose exchanged rates are needed
 
 Sample output
