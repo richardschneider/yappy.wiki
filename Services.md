@@ -4,9 +4,22 @@ Available services and their configuration is `tenant` specific.  [Permission](P
 
 The following service types (use) are currently defined
 
-- `forex` get the foreign exchange rates
+- `fxrates` get the foreign exchange rates
 - `translation` get a language translation for a phrase 
 - `authentication` authenticate a user
 
+Fxrates
+-----
 
- 
+Get the foreign exchanges rates for a specified currency.
+
+````javascript
+function (base, currencies, options)
+
+`base` - the base currency, an ISO-xxxx
+`currencies` - the `Array` of currencies whose exchanged rates are needed
+
+````
+Sample output
+````
+```` 
