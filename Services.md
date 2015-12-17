@@ -44,7 +44,7 @@ Get a translation in another language for a phrase.
 
 ## authentication 
 
-A service that simply identifies (authenticates) the user from the credentials (claims) in the request. The service must either return a user with at least an email address or `rejects`.
+A service that simply identifies (authenticates) the user from the credentials (claims) in the request. The service must either return a [`user`](https://github.com/richardschneider/yappy/blob/master/lib/model/resource/user.js) with at least an email address or a `Promise.reject()`.
 
 ````javascript
 function (req, options)
