@@ -33,3 +33,15 @@ Sample output
   }
 }
 ```` 
+
+## translation 
+
+Get a translation in another language for a phrase.
+
+**TODO**
+
+## authentication 
+
+Authenticate a user.
+
+**TODO**
