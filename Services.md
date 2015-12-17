@@ -2,7 +2,7 @@ The server relies upon a service adapter to perform a specific operation.  The o
 
 Available services and their configuration is `tenant` specific.  [Permission](Permissions#service) to `use` the service must available.
 
-The following service types (use) are currently defined
+The following service types (use) built-in, see [lib/services](https://github.com/richardschneider/yappy/tree/master/lib/service) for the implementations.
 
 - `fxrates` get the foreign exchange rates
 - `translation` get a language translation for a phrase 
