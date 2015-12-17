@@ -44,6 +44,11 @@ Get a translation in another language for a phrase.
 
 ## authentication 
 
-Authenticate a user.
+A service that simply identifies (authenticates) the user from the credentials (claims) in the request. The service must either return a user with at least an email address or `rejects`.
 
-**TODO**
+````javascript
+function (req, options)
+````
+- `req` - the incoming request.  Typically the `Authorization` HTTP header is examined.
+
+If successful a `user` object is returned.  At a minimal the `user` must include the `email` address.
