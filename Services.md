@@ -52,3 +52,18 @@ function (req, options)
 - `req` - the incoming request.  Typically the `Authorization` HTTP header is examined.
 
 If successful a `user` object is returned.  At a minimal the `user` must include the `email` address.
+
+````json
+{
+  "displayName": {
+    "tag": "en",
+    "text": "Alice"
+  },
+  "email": "alice@abc.org",
+  "name": {
+    "tag": "en",
+    "text": "Tom's Alice"
+  },
+  "homepage": "https://www.youtube.com/watch?v=aEj-mrwwaxo",
+}
+````
