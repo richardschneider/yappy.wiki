@@ -1,1 +1,1 @@
-Welcome to the ecom wiki!
+Welcome to the Yappy wiki!
